@@ -1,6 +1,0 @@
-Vivado Simulator v2024.2.2
-Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
-Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
-Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe -debug typical -L unisims_ver soc_top -snapshot soc_top_elab 
-Multi-threading is on. Using 10 slave threads.
-ERROR: [XSIM 43-3225] Cannot find design unit work.soc_top in library work located at xsim.dir/work.
