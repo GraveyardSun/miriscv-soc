@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="mig_synth_1" LaunchDir="C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.runs/mig_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="soc_clk_av_synth_1" LaunchDir="C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.runs/soc_clk_av_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="synth_1" LaunchDir="C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.runs/synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="mig_synth_1"/>
+		<Parent Id="soc_clk_av_synth_1"/>
+	</Run>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+		<Parameter Name="runs.enableClusterConf" Val="true" Type="bool"/>
+		<Parameter Name="general.shortenLongPath" Val="true" Type="bool"/>
+	</Parameters>
+	<ProductInfo Name="vivado"/>
+</Runs>
+

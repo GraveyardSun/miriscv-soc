@@ -1,0 +1,10 @@
+-------------------------------------
+| Tool Version : Vivado v.2024.2.2
+| Date         : Sun Oct 25 12:52:20 2026
+| Host         : NB-4365
+| Design       : checkpoint_soc_top
+| Device       : xc7a100t-csg324-1--
+-------------------------------------
+
+For more information on clockInfo.txt clock routing debug file see https://support.xilinx.com/s/article/000035660?language=en_US
+

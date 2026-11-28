@@ -1,0 +1,17 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../../rtl/uart/apb_uart.vhd" \
+"../../../../../../rtl/uart/slib_clock_div.vhd" \
+"../../../../../../rtl/uart/slib_counter.vhd" \
+"../../../../../../rtl/uart/slib_edge_detect.vhd" \
+"../../../../../../rtl/uart/slib_fifo.vhd" \
+"../../../../../../rtl/uart/slib_input_filter.vhd" \
+"../../../../../../rtl/uart/slib_input_sync.vhd" \
+"../../../../../../rtl/uart/slib_mv_filter.vhd" \
+"../../../../../../rtl/uart/uart_baudgen.vhd" \
+"../../../../../../rtl/uart/uart_interrupt.vhd" \
+"../../../../../../rtl/uart/uart_receiver.vhd" \
+"../../../../../../rtl/uart/uart_transmitter.vhd" \
+
+# Do not sort compile order
+nosort

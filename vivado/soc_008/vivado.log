@@ -1,0 +1,701 @@
+#-----------------------------------------------------------
+# Vivado v2024.2.2 (64-bit)
+# SW Build 6060944 on Thu Mar 06 19:10:01 MST 2025
+# IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+# SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+# Start of session at: Sun Oct 25 13:09:52 2026
+# Process ID         : 48212
+# Current directory  : C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent6740 C:\WorkProjects\hack_lab_soc\.kilo\worktrees\soc-008\soc\008-soc\vivado\soc_008\soc_008.xpr
+# Log file           : C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/vivado.log
+# Journal file       : C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008\vivado.jou
+# Running On         : NB-4365
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 22631
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-1355U
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 68357 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 72652 MB
+# Available Virtual  : 45246 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.xpr
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at C:/Xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at C:/Xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at C:/Xilinx/Vivado/2024.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+open_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:23 . Memory (MB): peak = 1667.188 ; gain = 437.590
+update_compile_order -fileset sources_1
+update_compile_order -fileset sim_1
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2024.2.2
+  **** Build date : Jan 17 2025 at 17:11:43
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2024.2.0
+  ****** Build date   : Oct 30 2024-21:19:07
+    **** Build number : 2024.2.1730312347
+      ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
+      ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:00 ; elapsed = 00:00:14 . Memory (MB): peak = 1707.750 ; gain = 7.738
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292B9CD57A
+set_property PROGRAM.FILE {C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.runs/impl_1/soc_top.bit} [get_hw_devices xc7a100t_0]
+current_hw_device [get_hw_devices xc7a100t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.runs/impl_1/soc_top.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+open_run impl_1
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.391 . Memory (MB): peak = 2032.910 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 5784 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.072 . Memory (MB): peak = 2192.656 ; gain = 0.000
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.055 . Memory (MB): peak = 2829.516 ; gain = 0.000
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.008 . Memory (MB): peak = 2829.516 ; gain = 0.000
+Read PlaceDB: Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 2891.156 ; gain = 61.641
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2891.156 ; gain = 0.000
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.583 . Memory (MB): peak = 2917.703 ; gain = 26.547
+Read Physdb Files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2917.703 ; gain = 88.188
+Restored from archive | CPU: 2.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2917.703 ; gain = 88.188
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2917.703 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 194 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 1 instance 
+  IOBUFDS_INTERMDISABLE => IOBUFDS_INTERMDISABLE (IBUFDS_INTERMDISABLE_INT(x2), INV, OBUFTDS(x2)): 2 instances
+  IOBUF_INTERMDISABLE => IOBUF_INTERMDISABLE (IBUF_INTERMDISABLE, OBUFT): 16 instances
+  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUFDS(x2)): 1 instance 
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 73 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 4 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 96 instances
+  SRLC32E => SRL16E: 1 instance 
+
+open_run: Time (s): cpu = 00:00:33 ; elapsed = 00:00:37 . Memory (MB): peak = 3380.848 ; gain = 1622.137
+open_report: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 3724.098 ; gain = 328.020
+CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.runs/impl_1/soc_top.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+report_timing_summary: Time (s): cpu = 00:00:20 ; elapsed = 00:00:30 . Memory (MB): peak = 4869.910 ; gain = 446.520
+close_design
+close_hw_manager
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'tb_soc'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'C:/Xilinx/Vivado/2024.2/data/xsim/xsim.ini' copied to run dir:'C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_soc' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj tb_soc_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/clocking/mig_7series_v4_2_clk_ibuf.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_clk_ibuf
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/clocking/mig_7series_v4_2_infrastructure.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_infrastructure
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/clocking/mig_7series_v4_2_iodelay_ctrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_iodelay_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/clocking/mig_7series_v4_2_tempmon.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_tempmon
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_arb_mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_arb_mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_arb_row_col.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_arb_row_col
+WARNING: [VRFC 10-8332] begin/end is required for generate-for in this mode of Verilog [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_arb_row_col.v:252]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_arb_select.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_arb_select
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_bank_cntrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_bank_cntrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_bank_common.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_bank_common
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_bank_compare.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_bank_compare
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_bank_mach.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_bank_mach
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_bank_queue.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_bank_queue
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_bank_state.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_bank_state
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_col_mach.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_col_mach
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_mc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_mc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_rank_cntrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_rank_cntrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_rank_common.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_rank_common
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_rank_mach.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_rank_mach
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/controller/mig_7series_v4_2_round_robin_arb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_round_robin_arb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/ecc/mig_7series_v4_2_ecc_buf.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ecc_buf
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/ecc/mig_7series_v4_2_ecc_dec_fix.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ecc_dec_fix
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/ecc/mig_7series_v4_2_ecc_gen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ecc_gen
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/ecc/mig_7series_v4_2_ecc_merge_enc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ecc_merge_enc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/ecc/mig_7series_v4_2_fi_xor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_fi_xor
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/ip_top/mig_7series_v4_2_memc_ui_top_std.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_memc_ui_top_std
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/ip_top/mig_7series_v4_2_mem_intfc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_mem_intfc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_byte_group_io.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_byte_group_io
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_byte_lane.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_byte_lane
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_calib_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_calib_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_if_post_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_if_post_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_mc_phy.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_mc_phy
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_mc_phy_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_mc_phy_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_of_pre_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_of_pre_fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_4lanes.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_4lanes
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ck_addr_cmd_delay.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_ck_addr_cmd_delay
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_dqs_found_cal.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_dqs_found_cal
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_dqs_found_cal_hr.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_dqs_found_cal_hr
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_init
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_cntlr.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_ocd_cntlr
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_data.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_ocd_data
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_edge.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_ocd_edge
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_lim.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_ocd_lim
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_ocd_mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_po_cntlr.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_ocd_po_cntlr
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_samp.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_ocd_samp
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_oclkdelay_cal.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_oclkdelay_cal
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_prbs_rdlvl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_prbs_rdlvl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_rdlvl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_rdlvl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_tempmon.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_tempmon
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_wrcal.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_wrcal
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_wrlvl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_wrlvl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_wrlvl_off_delay.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_phy_wrlvl_off_delay
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_prbs_gen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ddr_prbs_gen
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_poc_cc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_poc_cc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_poc_edge_store.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_poc_edge_store
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_poc_meta.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_poc_meta
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_poc_pd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_poc_pd
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_poc_tap_base.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_poc_tap_base
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_poc_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_poc_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/ui/mig_7series_v4_2_ui_cmd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ui_cmd
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/ui/mig_7series_v4_2_ui_rd_data.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ui_rd_data
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/ui/mig_7series_v4_2_ui_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ui_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/ui/mig_7series_v4_2_ui_wr_data.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_7series_v4_2_ui_wr_data
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/mig_mig_sim.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig_mig
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/mig.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mig
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.gen/sources_1/ip/soc_clk_av/soc_clk_av_clk_wiz.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_clk_av_clk_wiz
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.gen/sources_1/ip/soc_clk_av/soc_clk_av.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_clk_av
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/tb/ddr2_model.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ddr2_model
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/sd_reader.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sd_reader
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/sdcmd_ctrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sdcmd_ctrl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/PS2Receiver.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PS2Receiver
+INFO: [VRFC 10-311] analyzing module debouncer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/apb_timer.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apb_timer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/audio_ctrl_axi.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module audio_ctrl_axi
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/axi4_2_axi4lite.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi4_2_axi4lite
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/axi4lite_slave.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi4lite_slave
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/axi_async_fifo.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_async_fifo
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/axi_lite_apb_bridge.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_lite_apb_bridge
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/bram_ram.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module bram_ram
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/core_axi_bridge.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module core_axi_bridge
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/include/csr_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/csr.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module csr_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/daisy_chain.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module daisy_chain
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/ddr2_axi_bridge.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ddr2_axi_bridge
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/ddr2_axi_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ddr2_axi_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/dds_sine.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dds_sine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/fb_ram.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fb_ram
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/fifo.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/irq.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module interrupt_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/include/miriscv_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/include/miriscv_alu_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_alu.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_alu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/include/miriscv_opcodes_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/include/miriscv_gpr_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_control_unit.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_control_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/include/miriscv_mdu_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/include/miriscv_lsu_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/include/miriscv_decode_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_core.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_core
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_decode_stage.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_decode_stage
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_div.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_div
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_execute_stage.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_execute_stage
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_fetch_stage.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_fetch_stage
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_fetch_unit.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_fetch_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_gpr.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_gpr
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_lsu_step_e.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_lsu_step_e
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_lsu_step_m.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_lsu_step_m
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_mdu.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_mdu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_memory_stage.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_memory_stage
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_rvfi_controller.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_rvfi_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/miriscv_signextend.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module miriscv_signextend
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/ps2_axi.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ps2_axi
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/ps2_sb_ctrl.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ps2_sb_ctrl
+WARNING: [VRFC 10-8864] concatenation with an unsized literal will be treated as 32 bits [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/ps2_sb_ctrl.sv:83]
+WARNING: [VRFC 10-8864] concatenation with an unsized literal will be treated as 32 bits [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/ps2_sb_ctrl.sv:84]
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/pwm.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pwm
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/reset_sync.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reset_sync
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/sd_axi_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sd_axi_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/sine_rom.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sine_rom
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/soc_axi_xbar.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_axi_xbar
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/soc_axi_xbar_cdc.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_axi_xbar_cdc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/soc_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module soc_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/timer.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module timer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/upscaler.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module upscaler
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/vga_axi_pixwriter.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module vga_axi_pixwriter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/vga_axi_slave.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module vga_axi_slave
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/vga_axi_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module vga_axi_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/vga_ctrl.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module vga_ctrl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/tb/tb_soc.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_soc
+WARNING: [VRFC 10-8497] literal value 'd8600 truncated to fit in 10 bits [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/tb/tb_soc.sv:222]
+WARNING: [VRFC 10-3380] identifier 'got_pass' is used before its declaration [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/tb/tb_soc.sv:235]
+WARNING: [VRFC 10-3380] identifier 'got_fail' is used before its declaration [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/tb/tb_soc.sv:236]
+"xvhdl --incr --relax -prj tb_soc_vhdl.prj"
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:17 . Memory (MB): peak = 4878.375 ; gain = 0.000
+INFO: [USF-XSim-69] 'compile' step finished in '17' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_soc_behav xil_defaultlib.tb_soc xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_soc_behav xil_defaultlib.tb_soc xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 12 for port 'wr_data' [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/vga_axi_top.sv:134]
+WARNING: [VRFC 10-3091] actual bit length 1 differs from formal bit length 1024 for port 'dbg_poc' [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/mig_mig_sim.v:1079]
+WARNING: [VRFC 10-3091] actual bit length 12 differs from formal bit length 4 for port 'pi_dqs_found_lanes' [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_mc_phy_wrapper.v:1671]
+WARNING: [VRFC 10-3091] actual bit length 12 differs from formal bit length 4 for port 'pi_phase_locked_lanes' [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_mc_phy_wrapper.v:1679]
+WARNING: [VRFC 10-3091] actual bit length 12 differs from formal bit length 4 for port 'pi_dqs_found_lanes' [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_top.v:1339]
+WARNING: [VRFC 10-3091] actual bit length 2 differs from formal bit length 1 for port 'fine_adjust_lane_cnt' [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_calib_top.v:1962]
+WARNING: [VRFC 10-3091] actual bit length 2 differs from formal bit length 3 for port 'ba' [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/tb/tb_soc.sv:119]
+WARNING: [VRFC 10-5021] port 's_axi_rready' is not connected on this instance [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/soc_top.sv:558]
+WARNING: [VRFC 10-8864] concatenation with an unsized literal will be treated as 32 bits [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/ps2_sb_ctrl.sv:83]
+WARNING: [VRFC 10-8864] concatenation with an unsized literal will be treated as 32 bits [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/ps2_sb_ctrl.sv:84]
+WARNING: [VRFC 10-5021] port 'complex_oclk_prech_req' is not connected on this instance [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_calib_top.v:1317]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/PS2Receiver.sv" Line 24. Module PS2Receiver doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/PS2Receiver.sv" Line 92. Module debouncer doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/PS2Receiver.sv" Line 24. Module PS2Receiver doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/rtl/PS2Receiver.sv" Line 92. Module debouncer doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1fs
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package xil_defaultlib.miriscv_pkg
+Compiling package xil_defaultlib.miriscv_gpr_pkg
+Compiling package xil_defaultlib.miriscv_alu_pkg
+Compiling package xil_defaultlib.miriscv_mdu_pkg
+Compiling package xil_defaultlib.miriscv_lsu_pkg
+Compiling package xil_defaultlib.miriscv_decode_pkg
+Compiling package xil_defaultlib.miriscv_opcodes_pkg
+Compiling package xil_defaultlib.csr_pkg
+Compiling module unisims_ver.IBUF
+Compiling module unisims_ver.MMCME2_ADV(CLKFBOUT_MULT_F=8.0,C...
+Compiling module unisims_ver.BUFG
+Compiling module xil_defaultlib.soc_clk_av_clk_wiz
+Compiling module xil_defaultlib.soc_clk_av
+Compiling module xil_defaultlib.reset_sync
+Compiling module xil_defaultlib.miriscv_signextend(IN_WIDTH=21)
+Compiling module xil_defaultlib.miriscv_signextend(IN_WIDTH=13)
+Compiling module xil_defaultlib.miriscv_fetch_unit
+Compiling module xil_defaultlib.miriscv_fetch_stage(RVFI=1'b1)
+Compiling module xil_defaultlib.miriscv_gpr_default
+Compiling module xil_defaultlib.miriscv_signextend
+Compiling module xil_defaultlib.miriscv_decode_stage(RVFI=1'b1)
+Compiling module xil_defaultlib.miriscv_alu
+Compiling module xil_defaultlib.miriscv_div_default
+Compiling module xil_defaultlib.miriscv_mdu
+Compiling module xil_defaultlib.miriscv_lsu_step_e_default
+Compiling module xil_defaultlib.miriscv_execute_stage(RVFI=1'b1)
+Compiling module xil_defaultlib.daisy_chain
+Compiling module xil_defaultlib.interrupt_controller
+Compiling module xil_defaultlib.csr_controller
+Compiling module xil_defaultlib.miriscv_lsu_step_m_default
+Compiling module xil_defaultlib.miriscv_memory_stage(RVFI=1'b1)
+Compiling module xil_defaultlib.miriscv_control_unit
+Compiling module xil_defaultlib.miriscv_rvfi_controller
+Compiling module xil_defaultlib.miriscv_core_default
+Compiling module xil_defaultlib.bram_ram(RAM_SIZE_BYTES=307200,I...
+Compiling module xil_defaultlib.core_axi_bridge
+Compiling module xil_defaultlib.axi_async_fifo(DATA_W=69,DEPTH=4...
+Compiling module xil_defaultlib.axi_async_fifo(DATA_W=33,DEPTH=4...
+Compiling module xil_defaultlib.soc_axi_xbar_cdc
+Compiling module xil_defaultlib.soc_axi_xbar
+Compiling module xil_defaultlib.axi4_2_axi4lite
+Compiling module xil_defaultlib.axi4lite_slave
+Compiling module xil_defaultlib.sine_rom
+Compiling module xil_defaultlib.dds_sine
+Compiling module xil_defaultlib.fifo_default
+Compiling module xil_defaultlib.pwm
+Compiling module xil_defaultlib.audio_ctrl_axi
+Compiling module xil_defaultlib.debouncer
+Compiling module xil_defaultlib.PS2Receiver
+Compiling module xil_defaultlib.ps2_sb_ctrl
+Compiling module xil_defaultlib.ps2_axi
+Compiling module xil_defaultlib.vga_axi_slave
+Compiling module xil_defaultlib.axi_async_fifo(DATA_W=24,DEPTH=1...
+Compiling module xil_defaultlib.vga_axi_pixwriter_default
+Compiling module xil_defaultlib.fb_ram(DATA_W=8)
+Compiling module xil_defaultlib.upscaler
+Compiling module xil_defaultlib.vga_ctrl_default
+Compiling module xil_defaultlib.vga_axi_top
+Compiling module xil_defaultlib.sdcmd_ctrl
+Compiling module xil_defaultlib.sd_reader(CLK_DIV=3'b011,SIMULAT...
+Compiling module xil_defaultlib.sd_axi_top(SIMULATE=1)
+Compiling module xil_defaultlib.axi_lite_apb_bridge
+Compiling module xil_defaultlib.timer
+Compiling module xil_defaultlib.apb_timer_default
+Compiling architecture rtl of entity xil_defaultlib.slib_input_sync [slib_input_sync_default]
+Compiling architecture rtl of entity xil_defaultlib.slib_input_filter [\slib_input_filter(size=2)\]
+Compiling architecture rtl of entity xil_defaultlib.uart_interrupt [uart_interrupt_default]
+Compiling architecture rtl of entity xil_defaultlib.slib_edge_detect [slib_edge_detect_default]
+Compiling architecture rtl of entity xil_defaultlib.uart_baudgen [uart_baudgen_default]
+Compiling architecture rtl of entity xil_defaultlib.slib_clock_div [\slib_clock_div(ratio=8)\]
+Compiling architecture rtl of entity xil_defaultlib.slib_fifo [slib_fifo_default]
+Compiling architecture rtl of entity xil_defaultlib.slib_fifo [\slib_fifo(width=11)\]
+Compiling architecture rtl of entity xil_defaultlib.uart_transmitter [uart_transmitter_default]
+Compiling architecture rtl of entity xil_defaultlib.slib_counter [slib_counter_default]
+Compiling architecture rtl of entity xil_defaultlib.slib_mv_filter [slib_mv_filter_default]
+Compiling architecture rtl of entity xil_defaultlib.slib_input_filter [slib_input_filter_default]
+Compiling architecture rtl of entity xil_defaultlib.uart_receiver [uart_receiver_default]
+Compiling architecture rtl of entity xil_defaultlib.apb_uart [apb_uart_default]
+Compiling module xil_defaultlib.ddr2_axi_bridge(AW=32'b0100000,D...
+Compiling module unisims_ver.IDELAYCTRL_default
+Compiling module xil_defaultlib.mig_7series_v4_2_iodelay_ctrl(IO...
+Compiling module xil_defaultlib.mig_7series_v4_2_clk_ibuf(SYSCLK...
+Compiling module unisims_ver.XADC(INIT_40=16'b01000000000000,...
+Compiling module xil_defaultlib.mig_7series_v4_2_tempmon_default
+Compiling module unisims_ver.PLLE2_ADV(CLKFBOUT_MULT=6,CLKIN1...
+Compiling module unisims_ver.BUFH
+Compiling module unisims_ver.MMCME2_ADV(BANDWIDTH="HIGH",CLKF...
+Compiling module xil_defaultlib.mig_7series_v4_2_infrastructure(...
+Compiling module unisims_ver.SRLC32E_default
+Compiling module xil_defaultlib.mig_7series_v4_2_rank_cntrl(DQRD...
+Compiling module xil_defaultlib.mig_7series_v4_2_round_robin_arb...
+Compiling module xil_defaultlib.mig_7series_v4_2_round_robin_arb...
+Compiling module xil_defaultlib.mig_7series_v4_2_rank_common(DRA...
+Compiling module xil_defaultlib.mig_7series_v4_2_rank_mach(CS_WI...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_compare(CO...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_state(CWL=...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_queue(ORDE...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_cntrl(COL_...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_state(CWL=...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_queue(ORDE...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_cntrl(COL_...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_state(CWL=...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_queue(ORDE...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_cntrl(COL_...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_state(CWL=...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_queue(ORDE...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_cntrl(COL_...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_common(LOW...
+Compiling module xil_defaultlib.mig_7series_v4_2_round_robin_arb...
+Compiling module xil_defaultlib.mig_7series_v4_2_arb_row_col(CWL...
+Compiling module xil_defaultlib.mig_7series_v4_2_arb_select(CS_W...
+Compiling module xil_defaultlib.mig_7series_v4_2_arb_mux(CS_WIDT...
+Compiling module xil_defaultlib.mig_7series_v4_2_bank_mach(COL_W...
+Compiling module unisims_ver.RAM32M
+Compiling module xil_defaultlib.mig_7series_v4_2_col_mach(COL_WI...
+Compiling module xil_defaultlib.mig_7series_v4_2_mc(COL_WIDTH=10...
+Compiling module unisims_ver.OBUF
+Compiling module unisims_ver.OBUFT
+Compiling module unisims_ver.IOBUF_INTERMDISABLE(IBUF_LOW_PWR...
+Compiling module unisims_ver.IOBUFDS_INTERMDISABLE(DQS_BIAS="...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_of_pre_fifo...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_of_pre_fifo...
+Compiling module unisims_ver.BUFIO
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_if_post_fif...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_of_pre_fifo...
+Compiling module unisims_ver.PHASER_IN_PHY(BURST_MODE="TRUE",...
+Compiling module unisims_ver.PHASER_OUT_PHY(CLKOUT_DIV=2,DATA...
+Compiling module unisims_ver.IN_FIFO(ARRAY_MODE="ARRAY_MODE_4...
+Compiling module unisims_ver.OUT_FIFO(ARRAY_MODE="ARRAY_MODE_...
+Compiling module unisims_ver.ISERDESE2(INTERFACE_TYPE="MEMORY...
+Compiling module unisims_ver.IDELAYE2(HIGH_PERFORMANCE_MODE="...
+Compiling module unisims_ver.OSERDESE2(INIT_OQ=1'b1,INIT_TQ=1...
+Compiling module unisims_ver.OSERDESE2(INIT_OQ=1'b1,INIT_TQ=1...
+Compiling module unisims_ver.ODDR(DDR_CLK_EDGE="SAME_EDGE")
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_byte_group_...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_byte_lane(P...
+Compiling module unisims_ver.PHASER_OUT_PHY(CLKOUT_DIV=2,FINE...
+Compiling module unisims_ver.OSERDESE2(INIT_TQ=1'b1,SRVAL_TQ=...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_byte_group_...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_byte_lane(A...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_byte_group_...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_byte_lane(A...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_byte_group_...
+Compiling module unisims_ver.OBUFDS
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_byte_lane(A...
+Compiling module unisims_ver.PHY_CONTROL(AO_TOGGLE=1,BURST_MO...
+Compiling module unisims_ver.PHASER_REF
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_phy_4lanes(...
+WARNING: [VRFC 10-8809] cannot index into scalar type parameter/localparam 'PRESENT_DATA_A' [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_4lanes.v:709]
+WARNING: [VRFC 10-8809] cannot index into scalar type parameter/localparam 'PRESENT_DATA_B' [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_4lanes.v:708]
+WARNING: [VRFC 10-8809] cannot index into scalar type parameter/localparam 'PRESENT_DATA_C' [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_4lanes.v:707]
+WARNING: [VRFC 10-8809] cannot index into scalar type parameter/localparam 'PRESENT_DATA_D' [C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_4lanes.v:706]
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_mc_phy(DATA...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_mc_phy_wrap...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_prbs_gen(PR...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_phy_init(tC...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_phy_wrcal(C...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_phy_wrlvl_o...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_phy_dqs_fou...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_phy_rdlvl(C...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_phy_tempmon...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_calib_top(t...
+Compiling module xil_defaultlib.mig_7series_v4_2_ddr_phy_top(DDR...
+Compiling module xil_defaultlib.mig_7series_v4_2_mem_intfc(PAYLO...
+Compiling module xil_defaultlib.mig_7series_v4_2_ui_cmd(ADDR_WID...
+Compiling module xil_defaultlib.mig_7series_v4_2_ui_wr_data(APP_...
+Compiling module xil_defaultlib.mig_7series_v4_2_ui_rd_data(APP_...
+Compiling module xil_defaultlib.mig_7series_v4_2_ui_top(APP_DATA...
+Compiling module xil_defaultlib.mig_7series_v4_2_memc_ui_top_std...
+Compiling module xil_defaultlib.mig_mig_default
+Compiling module xil_defaultlib.mig
+Compiling module xil_defaultlib.ddr2_axi_top
+Compiling module xil_defaultlib.soc_top(SIMULATE=1,FIRMWARE_FILE...
+Compiling module xil_defaultlib.ddr2_model_default
+Compiling module xil_defaultlib.tb_soc
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_soc_behav
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:51 . Memory (MB): peak = 4878.375 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '51' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/vivado/soc_008/soc_008.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_soc_behav -key {Behavioral:sim_1:Functional:tb_soc} -tclbatch {tb_soc.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 fs
+source tb_soc.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+WARNING: File rtl/include/gpr_mem_init.mem referenced on C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig/user_design/rtl/ip_top/mig_7series_v4_2_mem_intfc.v at line 466 cannot be opened for reading. Please ensure that this file is available in the current working directory or parent directory of xsim.dir location specified via -xsimdir switch.
+WARNING: file design.txt could not be opened
+ *** Warning: The analog data file design.txt for XADC instance tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.temp_mon_enabled.u_tempmon.xadc_supplied_temperature.XADC_inst was not found. Use the SIM_MONITOR_FILE parameter to specify the analog data file name or use the default name: design.txt.
+
+############# Write Clocks PLLE2_ADV Parameters #############
+
+nCK_PER_CLK      =       2
+CLK_PERIOD       =    4999
+CLKIN1_PERIOD    =   4.999
+DIVCLK_DIVIDE    =       1
+CLKFBOUT_MULT    =       6
+VCO_PERIOD       =   833.0
+CLKOUT0_DIVIDE_F =       2
+CLKOUT1_DIVIDE   =       4
+CLKOUT2_DIVIDE   =      64
+CLKOUT3_DIVIDE   =       8
+CLKOUT0_PERIOD   =    1666
+CLKOUT1_PERIOD   =    3332
+CLKOUT2_PERIOD   =   53312
+CLKOUT3_PERIOD   =    6664
+CLKOUT4_PERIOD   =    6664
+############################################################
+
+############# MMCME2_ADV Parameters #############
+
+MMCM_MULT_F           =           7
+MMCM_VCO_FREQ (MHz)   = 1200.000
+MMCM_VCO_PERIOD       = 833.333
+#################################################
+
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : BYTE_LANES_B0 = f BYTE_LANES_B1 = 0 DATA_CTL_B0 = 5 DATA_CTL_B1 = 0
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : HIGHEST_LANE =           4 HIGHEST_LANE_B0 =           4 HIGHEST_LANE_B1 =           0
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : HIGHEST_BANK =           1
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : FREQ_REF_PERIOD         = 1666.00 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : DDR_TCK                 = 3333 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PO_S2_TAPS_SIZE         = 13.02 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PO_CIRC_BUF_EARLY       = 1 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PO_CIRC_BUF_OFFSET      = 1783.43 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PO_CIRC_BUF_META_ZONE   = 200.00 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PO_STG2_FINE_INTR_DLY   = 944.72 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PO_STG2_COARSE_INTR_DLY = 604.85 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PO_STG2_INTRINSIC_DELAY = 1549.57 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PO_CIRC_BUF_DELAY       = 60 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PO_INTRINSIC_DELAY      = 1549.57 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PO_DELAY                = 2330.51 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PO_OCLK_DELAY           = 0 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : L_PHY_0_PO_FINE_DELAY   = 60 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PI_STG1_INTRINSIC_DELAY = 0.00 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PI_STG2_INTRINSIC_DELAY = 919.47 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PI_INTRINSIC_DELAY      = 919.47 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PI_MAX_STG2_DELAY       = 819.98 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PI_OFFSET               = 212.00 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : PI_STG2_DELAY           = 212.00 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy :PI_STG2_DELAY_CAND       = 212.00 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : DEFAULT_RCLK_DELAY      = 16 
+tb_soc.u_soc.u_ddr2.u_mig.u_mig_mig.u_memc_ui_top_std.mem_intfc0.ddr_phy_top0.u_ddr_mc_phy_wrapper.u_ddr_mc_phy : RCLK_SELECT_EDGE        = 111 
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_soc_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:01:14 . Memory (MB): peak = 4878.375 ; gain = 0.000
+run all
+TB: TX byte rx = 0xxx @ 5745000.0 ps ns
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\WorkProjects\hack_lab_soc\.kilo\worktrees\soc-008\soc\008-soc\rtl\soc_top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\WorkProjects\hack_lab_soc\.kilo\worktrees\soc-008\soc\008-soc\tb\tb_soc.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\WorkProjects\hack_lab_soc\.kilo\worktrees\soc-008\soc\008-soc\rtl\soc_top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\WorkProjects\hack_lab_soc\.kilo\worktrees\soc-008\soc\008-soc\rtl\soc_top.sv:]
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\WorkProjects\hack_lab_soc\.kilo\worktrees\soc-008\soc\008-soc\rtl\soc_top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\WorkProjects\hack_lab_soc\.kilo\worktrees\soc-008\soc\008-soc\tb\tb_soc.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\WorkProjects\hack_lab_soc\.kilo\worktrees\soc-008\soc\008-soc\rtl\soc_top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\WorkProjects\hack_lab_soc\.kilo\worktrees\soc-008\soc\008-soc\rtl\soc_top.sv:]
+exit
+INFO: [Common 17-206] Exiting Vivado at Sun Oct 25 13:32:13 2026...

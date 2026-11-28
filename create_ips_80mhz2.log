@@ -1,0 +1,59 @@
+#-----------------------------------------------------------
+# Vivado v2024.2.2 (64-bit)
+# SW Build 6060944 on Thu Mar 06 19:10:01 MST 2025
+# IP Build 6050500 on Thu Mar  6 23:33:39 MST 2025
+# SharedData Build 6060542 on Thu Mar 06 10:31:07 MST 2025
+# Start of session at: Sun Oct 25 11:01:45 2026
+# Process ID         : 59708
+# Current directory  : C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc
+# Command line       : vivado.exe -mode batch -source vivado\create_ips.tcl -log create_ips_80mhz2.log -journal create_ips_80mhz2.jou
+# Log file           : C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/create_ips_80mhz2.log
+# Journal file       : C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc\create_ips_80mhz2.jou
+# Running On         : NB-4365
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 22631
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-1355U
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 68357 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 72652 MB
+# Available Virtual  : 45177 MB
+#-----------------------------------------------------------
+source {vivado\create_ips.tcl}
+# set script_dir [file dirname [file normalize [info script]]]
+# set root_dir   [file normalize "$script_dir/.."]
+# set part       xc7a100tcsg324-1
+# create_project soc_008 $script_dir/soc_008 -part $part -force
+create_project: Time (s): cpu = 00:00:01 ; elapsed = 00:00:08 . Memory (MB): peak = 623.723 ; gain = 194.203
+# set_property target_language Verilog [current_project]
+# create_ip -name clk_wiz -vendor xilinx.com -library ip -version 6.0 -module_name soc_clk_av
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+# set_property -dict [list \
+#     CONFIG.PRIM_SOURCE {Single_ended_clock_capable_pin} \
+#     CONFIG.PRIMITIVE {MMCM} \
+#     CONFIG.CLKIN1_JITTER_PS {100.0} \
+#     CONFIG.CLKOUT1_USED {true} \
+#     CONFIG.CLKOUT2_USED {true} \
+#     CONFIG.CLKOUT3_USED {true} \
+#     CONFIG.CLKOUT1_REQUESTED_OUT_FREQ {49.2308} \
+#     CONFIG.CLKOUT2_REQUESTED_OUT_FREQ {40.000} \
+#     CONFIG.CLKOUT3_REQUESTED_OUT_FREQ {80.000} \
+#     CONFIG.RESET_TYPE {ACTIVE_LOW} \
+#     CONFIG.USE_RESET {true} \
+# ] [get_ips soc_clk_av]
+# read_ip $root_dir/ip/mig/mig.xci
+WARNING: [Vivado 12-13650] The IP file 'C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig/mig.xci' has been moved from its original location, as a result the outputs for this IP will now be generated in 'c:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/ip/mig'. Alternatively a copy of the IP can be imported into the project using one of the 'import_ip' or 'import_files' commands.
+# upgrade_ip -quiet [get_ips mig]
+# generate_target all [get_ips]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'soc_clk_av'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'soc_clk_av'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'soc_clk_av'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'soc_clk_av'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'soc_clk_av'...
+# close_project
+INFO: [Common 17-206] Exiting Vivado at Sun Oct 25 11:02:03 2026...

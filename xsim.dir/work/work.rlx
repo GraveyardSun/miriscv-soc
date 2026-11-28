@@ -1,0 +1,7 @@
+0.7
+2020.2
+Mar  6 2025
+19:11:35
+C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/tb/ddr2_model.v,1792898796,verilog,,,C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/tb/ddr2_model_parameters.vh,ddr2_model,,,tb,,,,,
+C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/tb/ddr2_model_parameters.vh,1792898796,verilog,,,,,,,,,,,,
+C:/WorkProjects/hack_lab_soc/.kilo/worktrees/soc-008/soc/008-soc/tb/tb_soc.sv,1792917301,systemVerilog,,,,tb_soc,,,rtl/include;tb,,,,,
