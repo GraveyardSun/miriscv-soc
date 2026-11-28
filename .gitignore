@@ -1,0 +1,22 @@
+# Артефакты Vivado-проекта (регенерируются vivado/create_ips.tcl)
+vivado/soc_008/
+vivado/.Xil/
+vivado/hs_err_*
+.xil/
+
+# xsim-артефакты линта (T7)
+xsim.dir/
+*.pb
+*.jou
+xvlog.log
+xelab.log
+
+# MIG: сгенерированные копии (источник истины — mig.xci/mig.xml/mig_a.prj)
+ip/mig/doc/
+ip/mig/mig/
+ip/mig/mig.bmj
+ip/mig/mig_xmdf.tcl
+ip/mig/xil_txt.*
+# журналы batch-прогонов vivado
+create_ips_*.log
+check_elab_*.log
